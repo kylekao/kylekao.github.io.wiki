@@ -1,0 +1,1 @@
+2023-04-05-Solve Mac Mandarain Input by install [McBopomofo](https://mcbopomofo.openvanilla.org/)
